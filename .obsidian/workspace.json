@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Methodology/Bug-Bounty-Methodology.md.md",
+                "file": "Methodology/Phase 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bug-Bounty-Methodology.md"
+              "title": "Phase 2"
             }
           }
         ]
@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "706a91e07f1140dd",
@@ -184,8 +183,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "77b93e90398f7a51",
+  "active": "0d37f4b9730f04d2",
   "lastOpenFiles": [
+    "Methodology/Bug-Bounty-Methodology.md",
+    "Methodology/Phase 2.md",
     "Methodology/Scope.md.md",
     "Methodology/Bug-Bounty-Methodology.md.md",
     "Methodology/Bug-Hunting-Workflow.md/Untitled.md",
